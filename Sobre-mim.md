@@ -1,8 +1,8 @@
 Boas-vindas à minha documentação!
+1. [Quem sou eu](#Quem-sou-eu)
+2. [O que eu fiz por aí](#O-que-eu-fiz-por-aí)
+3. [O que eu tenho aprendido](#O-que-tenho-aprendido)
 
-![This is my photo](https://github.com/LdAAndrade1/About-me/blob/main/Perfil2.png)
-
-[ldaandrade88@gmail.com](mailto:ldaandrade88@gmail.com)
 
 # Quem sou eu
 
